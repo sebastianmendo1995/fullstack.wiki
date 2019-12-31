@@ -40,4 +40,4 @@
 | Column Name     | Data Type     | Details                   |
 | ----------------|:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| space_id        | integer       | not null, primary key     |
+| space_id        | integer       | not null, foreign key     |
