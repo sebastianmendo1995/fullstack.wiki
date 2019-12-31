@@ -1,0 +1,43 @@
+## Users
+
+| Column Name     | Data Type     | Details                   |
+| ----------------|:-------------:| -------------------------:|
+| id              | integer       | not null, primary key     |
+| first_name      | string        | not null |
+| last_name       | string        | not null |
+| phone_number    | integer       |  |
+| company_name    | string        |  |
+| job_title       | string        |  |
+| email           | string        | not null, indexed, unique | 
+| password_digest | string        | not null                  |
+| session_token   | string        | not null, indexed, unique | 
+| create_at       | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+
+## Space
+
+| Column Name     | Data Type     | Details                   |
+| ----------------|:-------------:| -------------------------:|
+| id              | integer       | not null, primary key     |
+| host_id         | integer       | not null, indexed, foreign key |
+| address         | string        | not null |
+| unit            | integer       | not null |
+| city            | string        | not null |
+| state           | string        | not null |
+| zip_code        | integer       | not null |
+| title           | integer       | not null |
+| description     | text          | not null |
+| square_ft       | integer       | not null |
+| rules           | string        | not null |
+| wifi            | string        | not null |
+| access          | string        | |
+| availability    | datetime      | not null |
+| cancel_policy   | integer       | not null |
+| activities      | array         | not null |
+ 
+## Bookings
+
+| Column Name     | Data Type     | Details                   |
+| ----------------|:-------------:| -------------------------:|
+| id              | integer       | not null, primary key     |
+| space_id        | integer       | not null, primary key     |
