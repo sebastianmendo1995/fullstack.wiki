@@ -33,8 +33,27 @@
 | access          | string        | |
 | availability    | datetime      | not null |
 | cancel_policy   | integer       | not null |
-| activities      | array         | not null |
+
+## Activities
+
+| Column Name     | Data Type     | Details                   |
+| ----------------|:-------------:| -------------------------:|
+| id              | integer       | not null, primary key     |
+| name         | string       | not null, indexed  |
  
+* add_index name
+
+## SpaceActivities
+
+| Column Name     | Data Type     | Details                   |
+| ----------------|:-------------:| -------------------------:|
+| id              | integer       | not null, primary key     |
+| space_id         | integer       | not null, indexed, foreign key  |
+| activities_id         | integer       | not null, indexed, foreign key  |
+
+* add_index space_id
+* add_index [space_id, activities_id], unique: true
+
 ## Bookings
 
 | Column Name     | Data Type     | Details                   |
