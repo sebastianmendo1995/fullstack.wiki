@@ -9,7 +9,6 @@
         phoneNumber: 4156404613,
         companyName: App Academy,
         jobTitle: Software Engineer,
-        spaces: [1, 5]
       },
       5: {
         id: 5,
@@ -19,7 +18,6 @@
         phoneNumber: 4443436600,
         companyName: Medical Center,
         jobTitle: Doctor,
-        spaces: [2, 3]
       }
     },
     spaces: {
