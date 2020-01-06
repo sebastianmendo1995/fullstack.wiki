@@ -60,3 +60,4 @@
 | ----------------|:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | space_id        | integer       | not null, foreign key     |
+| date        | datetime       | not null   |
