@@ -30,9 +30,20 @@
 | square_ft       | integer       | not null |
 | rules           | string        | not null |
 | wifi            | string        | not null |
-| access          | string        | |
-| availability    | datetime      | not null |
-| cancel_policy   | integer       | not null |
+| access          | string        |          |
+| monday          | boolean       | not null |
+| tuesday         | boolean       | not null |
+| wednesday       | boolean       | not null |
+| thursday        | boolean       | not null |
+| friday          | boolean       | not null |
+| saturday        | boolean       | not null |
+| sunday          | boolean       | not null |
+| open_time       | time          | not null |
+| close_time      | time          | not null |
+| notice          | integer       | not null |
+| create_at       | datetime      | not null |
+| updated_at      | datetime      | not null |
+
 
 ## Activities
 
