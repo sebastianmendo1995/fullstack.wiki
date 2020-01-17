@@ -41,6 +41,10 @@
 | open_time       | time          | not null |
 | close_time      | time          | not null |
 | notice          | integer       | not null |
+| lat             | float       | not null |
+| lng             | float       | not null |
+| price           | integer       | not null |
+| capacity        | integer       | not null |
 | create_at       | datetime      | not null |
 | updated_at      | datetime      | not null |
 
@@ -71,4 +75,4 @@
 | ----------------|:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | space_id        | integer       | not null, foreign key     |
-| date        | datetime       | not null   |
+| date            | datetime      | not null   |
