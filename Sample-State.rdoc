@@ -71,3 +71,15 @@
   session: { 
      currentUserId: 1 
   }
+  ui:{
+     page: {
+         totalPages:1
+     },
+     filters: {
+         bounds: {},
+         capacity: 100,
+         maxPrice: 250,
+         maxCapacity: 100,
+         page: 1
+     }
+  }
